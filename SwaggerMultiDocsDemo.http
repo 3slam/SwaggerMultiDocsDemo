@@ -1,0 +1,6 @@
+@SwaggerMultiDocsDemo_HostAddress = http://localhost:5233
+
+GET {{SwaggerMultiDocsDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
